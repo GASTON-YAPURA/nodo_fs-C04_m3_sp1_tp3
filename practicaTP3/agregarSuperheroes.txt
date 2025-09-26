@@ -1,0 +1,90 @@
+[
+  {
+    "id": 4,
+    "nombreSuperheroe": "Capitán América",
+    "nombreReal": "Steve Rogers",
+    "nombreSociedad": "Avenger",
+    "edad": 105,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Moral rígida",
+    "poder": [
+      "Fuerza sobrehumana",
+      "Reflejos mejorados",
+      "Estratega militar"
+    ],
+    "habilidadEspecial": "Escudo indestructible",
+    "aliado": [
+      "Ironman",
+      "Falcon"
+    ],
+    "enemigo": [
+      "Red Skull"
+    ]
+  },
+  {
+    "id": 5,
+    "nombreSuperheroe": "Black Panther",
+    "nombreReal": "T'Challa",
+    "nombreSociedad": "Rey de Wakanda",
+    "edad": 35,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Protección de su nación",
+    "poder": [
+      "Fuerza aumentada",
+      "Reflejos felinos",
+      "Tecnología avanzada"
+    ],
+    "habilidadEspecial": "Traje de vibranium",
+    "aliado": [
+      "Shuri",
+      "Avengers"
+    ],
+    "enemigo": [
+      "Killmonger"
+    ]
+  },
+  {
+    "id": 6,
+    "nombreSuperheroe": "Doctor Strange",
+    "nombreReal": "Stephen Strange",
+    "nombreSociedad": "Maestro de las Artes Místicas",
+    "edad": 42,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Limitación física",
+    "poder": [
+      "Manipulación del tiempo",
+      "Magia",
+      "Proyecciones astrales"
+    ],
+    "habilidadEspecial": "Hechizos místicos",
+    "aliado": [
+      "Wong",
+      "Avengers"
+    ],
+    "enemigo": [
+      "Dormammu"
+    ]
+  },
+  {
+    "id": 7,
+    "nombreSuperheroe": "Scarlet Witch",
+    "nombreReal": "Wanda Maximoff",
+    "nombreSociedad": "Avenger",
+    "edad": 30,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Inestabilidad emocional",
+    "poder": [
+      "Telequinesis",
+      "Telepatía",
+      "Manipulación de la realidad"
+    ],
+    "habilidadEspecial": "Magia del caos",
+    "aliado": [
+      "Vision",
+      "Doctor Strange"
+    ],
+    "enemigo": [
+      "Agatha Harkness"
+    ]
+  }
+]

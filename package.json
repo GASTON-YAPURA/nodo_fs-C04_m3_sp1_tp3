@@ -1,0 +1,11 @@
+{
+  "name": "nodo_fs-c04_m3_sp1_tp3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Yapura Gaston",
+  "license": "ISC",
+  "description": ""
+}
